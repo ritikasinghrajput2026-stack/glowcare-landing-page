@@ -1,0 +1,432 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowCare - Natural Skincare</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffafa;
+    color: #444;
+}
+
+/* Navbar */
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #bd7587;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #bd7587;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 500px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: #f9e9ec;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #754b56;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd7587;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #925568;
+}
+
+.hero-image {
+    flex: 1;
+    min-height: 300px;
+    background: #edcbd2;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottle {
+    background: #fffaf5;
+    width: 145px;
+    height: 200px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #a66576;
+    font-weight: bold;
+    box-shadow: 0 10px 25px #c99da5;
+}
+
+.bottle span {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Common Sections */
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #754b56;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* About Section */
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Products Section */
+
+.products {
+    background: #fffafa;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px #eee;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-icon {
+    height: 130px;
+    background: #f8e8eb;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.product-card h3 {
+    color: #754b56;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+/* Contact Section */
+
+.contact {
+    background: #f8e9ec;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background: #754b56;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 260px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<header>
+    <div class="logo">GlowCare.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Discover Your Natural Glow</h1>
+
+        <p>
+            Healthy skin begins with the right care.
+            Explore our gentle skincare collection
+            and bring out your natural beauty.
+        </p>
+
+        <a href="#products" class="btn">Shop Now</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="bottle">
+            GLOWCARE
+            <span>Natural Skin Serum</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About GlowCare</h2>
+
+    <p class="section-subtitle">
+        Beauty begins with healthy skin.
+    </p>
+
+    <p>
+        GlowCare is a skincare brand created to
+        celebrate natural beauty. Our goal is to
+        make skincare simple, gentle and enjoyable.
+        We believe that everyone deserves to feel
+        confident in their own skin. Discover a
+        simple skincare routine with GlowCare.
+    </p>
+
+</section>
+
+<!-- Products Section -->
+
+<section class="products" id="products">
+
+    <h2 class="section-title">Our Products</h2>
+
+    <p class="section-subtitle">
+        Explore our skincare collection.
+    </p>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <div class="product-icon">🧴</div>
+            <h3>Face Serum</h3>
+            <p>
+                A simple addition to your
+                daily skincare routine.
+            </p>
+        </div>
+
+        <div class="product-card">
+            <div class="product-icon">🌸</div>
+            <h3>Face Cream</h3>
+            <p>
+                A gentle skincare essential
+                for everyday care.
+            </p>
+        </div>
+
+        <div class="product-card">
+            <div class="product-icon">🍃</div>
+            <h3>Face Cleanser</h3>
+            <p>
+                Keep your skincare routine
+                fresh and simple.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <p>
+        Have questions about GlowCare?
+        We would love to hear from you.
+    </p>
+
+    <a href="mailto:glowcare@example.com"
+       class="btn">Contact Us</a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p>© 2026 GlowCare. All Rights Reserved.</p>
+    <p>Designed with care and creativity.</p>
+
+</footer>
+
+</body>
+</html>
